@@ -1,0 +1,11 @@
+pandas
+numpy
+kafka-python
+scikit-learn
+joblib
+fastapi
+uvicorn
+dash
+pyarrow
+pyspark
+apache-airflow==2.6.3

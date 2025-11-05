@@ -1,0 +1,11 @@
+supplier_id,supplier_name,location,avg_lead_days,on_time_percent
+S001,Supplier_1,Chennai,5,93.42
+S002,Supplier_2,Pune,6,94.91
+S003,Supplier_3,Delhi,4,85.29
+S004,Supplier_4,Delhi,6,98.58
+S005,Supplier_5,Kolkata,6,96.65
+S006,Supplier_6,Kolkata,3,87.97
+S007,Supplier_7,Bengaluru,4,87.55
+S008,Supplier_8,Pune,4,87.57
+S009,Supplier_9,Mumbai,4,89.26
+S010,Supplier_10,Pune,6,92.35

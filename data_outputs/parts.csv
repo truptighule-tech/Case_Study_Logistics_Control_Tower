@@ -1,0 +1,16 @@
+part_id,part_name,unit_cost,category
+PART001,Engine,32480,Mechanical
+PART002,Axle,46434,Electrical
+PART003,Gearbox,30658,Mechanical
+PART004,Wheel,23942,Mechanical
+PART005,Seat,23431,Electrical
+PART006,Battery,7747,Electrical
+PART007,Brake,5189,Mechanical
+PART008,Chassis,24118,Electrical
+PART009,Suspension,40773,Body
+PART010,Radiator,6899,Mechanical
+PART011,Door,6267,Body
+PART012,Headlight,36551,Body
+PART013,Mirror,16394,Electrical
+PART014,Fuel Tank,8556,Mechanical
+PART015,Steering,8890,Body
